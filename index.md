@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-11-30 | 2611.35414 | SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs | cs.CL | [2611.35414_shrek-scoring-hop-chains-for-retrieval-of-evidence-over-know](papers/2026-11/2611.35414_shrek-scoring-hop-chains-for-retrieval-of-evidence-over-know) |
+| 2026-11-30 | 2611.35363 | Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes | cs.AI | [2611.35363_knowledge-graph-guided-temporal-behavior-interpretation-with](papers/2026-11/2611.35363_knowledge-graph-guided-temporal-behavior-interpretation-with) |
 | 2026-11-27 | 2611.34708 | From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs | cs.AI, cs.CL, cs.LG | [2611.34708_from-shared-patterns-to-individual-evidence-two-stage-reason](papers/2026-11/2611.34708_from-shared-patterns-to-individual-evidence-two-stage-reason) |
 | 2026-11-27 | 2611.34436 | Grounding User Preferences in Shared Multimodal Concepts for Recommendation | cs.IR | [2611.34436_grounding-user-preferences-in-shared-multimodal-concepts-for](papers/2026-11/2611.34436_grounding-user-preferences-in-shared-multimodal-concepts-for) |
 | 2026-11-26 | 2611.34247 | Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle | cs.AI, q-bio.QM | [2611.34247_did-the-model-forecast-it-or-already-know-it-evaluating-larg](papers/2026-11/2611.34247_did-the-model-forecast-it-or-already-know-it-evaluating-larg) |
