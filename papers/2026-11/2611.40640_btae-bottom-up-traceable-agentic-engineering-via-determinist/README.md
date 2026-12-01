@@ -1,0 +1,16 @@
+# BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance
+
+- arXiv: https://arxiv.org/abs/2611.40640  (v1, submitted 2026-11-30, updated 2026-11-30)
+- Authors: Zhengshuai Yang, Changyun Li
+- Categories: cs.SE, cs.AI
+- Collected: 2026-12-01 (KST)
+
+## Abstract
+
+Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass completion gates while flooding agent contexts. We decouple structural facts from governance authority by tracking a four-dimensional epistemic state-design approval, implementation mapping, verification execution, and ATMS-sliced defeasible validity-for every logical engineering entity, and introduce Bottom-Up Traceable Agentic Engineering (BTAE) and its Engineering Protocol Engine (EPE), pairing an atomic Directory-Merkle Engineering Knowledge Graph (EKG) with a fail-closed Engineering Governance Plane (EGP). EPE derives policy-enforced risk floors and global protected paths from EKG blast radii, assembles bounded contexts with fail-closed caching, enforces Ed25519 approvals and time-bounded ADR waivers, and binds JUnit artifacts to SHA-256 manifests, ATMS slices separating undercut from rebutted failures, and hash-chain audit logs. Evaluated on the self-hosted 7,338-LOC EPE repository (426 nodes, 368 tests) and a 620-trial fault-injection benchmark (14 families, 560 adversarial + 60 valid), EPE achieves 10/10 byte-identical rebuilds in 132.2 ms (57.5 ms incremental), lowers conditional false acceptance from 49.5% (Git+CI+static stack B3) to 11.1% (95% CI 8.7-13.9) under anchored policy boundaries (25.4% with local risk floors) with 0/60 false rejections on valid workflows, compresses contexts by 97.6% vs. full repo, and shrinks ATMS slices by 78.9%, while quantifying 15/15 lazy-loading blocks.
+
+## Figure 1
+
+![Figure 1](fig1.png)
+
+Figure 1: Overview of Bottom-Up Traceable Agentic Engineering (BTAE) and the Engineering Protocol Engine (EPE). Left: the non-waterfall seven-layer responsibility stack (L0–L6). Center: strict separation between the fact-only Engineering Knowledge Graph (EKG) and the authority-enforcing Engineering Governance Plane (EGP) operating over the decoupled 4D epistemic state S(e). Right: explicit trust boundaries across read-only MCP/Skill planning, capability-attested host adapters, and manifest-bound CI evidence.
