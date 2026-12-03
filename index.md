@@ -2,6 +2,10 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-04 | 2612.04185 | Benchmarking Topological Queries in Pangenome Graphs | cs.DB | [2612.04185_benchmarking-topological-queries-in-pangenome-graphs](papers/2026-12/2612.04185_benchmarking-topological-queries-in-pangenome-graphs) |
+| 2026-12-04 | 2612.03395 | Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable | cs.AI | [2612.03395_navigate-don-t-generate-making-ai-mediated-access-to-public](papers/2026-12/2612.03395_navigate-don-t-generate-making-ai-mediated-access-to-public) |
+| 2026-12-04 | 2612.03321 | Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering | cs.CL | [2612.03321_coupled-activation-flow-and-submodular-path-selection-for-co](papers/2026-12/2612.03321_coupled-activation-flow-and-submodular-path-selection-for-co) |
+| 2026-12-04 | 2612.02922 | Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs | cs.CL, cs.AI | [2612.02922_remember-me-enhancing-long-term-character-persistence-in-llm](papers/2026-12/2612.02922_remember-me-enhancing-long-term-character-persistence-in-llm) |
 | 2026-12-02 | 2505.24226 | E^2GraphRAG: Advancing the Empirical Pareto Frontier in Efficiency and Effectiveness for Graph-based RAG | cs.AI | [2505.24226_e-2graphrag-advancing-the-empirical-pareto-frontier-in-effic](papers/2026-12/2505.24226_e-2graphrag-advancing-the-empirical-pareto-frontier-in-effic) |
 | 2026-12-02 | 2612.01304 | Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios | cs.AI | [2612.01304_hybridizing-large-language-models-and-ontologies-for-the-aut](papers/2026-12/2612.01304_hybridizing-large-language-models-and-ontologies-for-the-aut) |
 | 2026-12-02 | 2612.01462 | From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction | cs.CL, cs.AI | [2612.01462_from-treatment-diary-of-frozen-shoulder-to-knowledge-graph-l](papers/2026-12/2612.01462_from-treatment-diary-of-frozen-shoulder-to-knowledge-graph-l) |
