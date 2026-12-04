@@ -2,6 +2,10 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-04 | 2612.05414 | Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning | cs.IR, cs.AI, cs.CL | [2612.05414_ontology-rag-zero-llm-index-subject-document-ontologies-and](papers/2026-12/2612.05414_ontology-rag-zero-llm-index-subject-document-ontologies-and) |
+| 2026-12-04 | 2612.04873 | Qure-VL: Long-Tail Automated Radiology Report Generation | cs.AI | [2612.04873_qure-vl-long-tail-automated-radiology-report-generation](papers/2026-12/2612.04873_qure-vl-long-tail-automated-radiology-report-generation) |
+| 2026-12-04 | 2612.04731 | A Neuro-Symbolic Framework for Knowledge Graph Construction from Text | cs.CL, cs.AI | [2612.04731_a-neuro-symbolic-framework-for-knowledge-graph-construction](papers/2026-12/2612.04731_a-neuro-symbolic-framework-for-knowledge-graph-construction) |
+| 2026-12-04 | 2612.04593 | Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit | cs.AI, cs.DL | [2612.04593_scholarly-communication-should-employ-world-models-to-make-i](papers/2026-12/2612.04593_scholarly-communication-should-employ-world-models-to-make-i) |
 | 2026-12-04 | 2612.02935 | LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement | cs.CL | [2612.02935_llms-probe-experts-decide-disagreement-guided-taxonomy-refin](papers/2026-12/2612.02935_llms-probe-experts-decide-disagreement-guided-taxonomy-refin) |
 | 2026-12-04 | 2603.04259 | When AI Fails, What Works? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies | cs.CY, cs.AI | [2603.04259_when-ai-fails-what-works-a-data-driven-taxonomy-of-real-worl](papers/2026-12/2603.04259_when-ai-fails-what-works-a-data-driven-taxonomy-of-real-worl) |
 | 2026-12-04 | 2608.28394 | BEACON: Behavior-Anchored Cross-Source Knowledge Graph Construction for Cyber Threat Intelligence | cs.CR, cs.CL | [2608.28394_beacon-behavior-anchored-cross-source-knowledge-graph-constr](papers/2026-12/2608.28394_beacon-behavior-anchored-cross-source-knowledge-graph-constr) |
