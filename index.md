@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-07 | 2612.06652 | E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking | cs.IR, cs.SI | [2612.06652_e4el-crf-based-efficient-zero-shot-end-to-end-framework-for](papers/2026-12/2612.06652_e4el-crf-based-efficient-zero-shot-end-to-end-framework-for) |
+| 2026-12-07 | 2612.06456 | Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples | cs.CL, cs.AI, cs.IR | [2612.06456_evidential-graph-reasoning-for-llm-factuality-a-belief-funct](papers/2026-12/2612.06456_evidential-graph-reasoning-for-llm-factuality-a-belief-funct) |
 | 2026-12-04 | 2612.05414 | Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning | cs.IR, cs.AI, cs.CL | [2612.05414_ontology-rag-zero-llm-index-subject-document-ontologies-and](papers/2026-12/2612.05414_ontology-rag-zero-llm-index-subject-document-ontologies-and) |
 | 2026-12-04 | 2612.04873 | Qure-VL: Long-Tail Automated Radiology Report Generation | cs.AI | [2612.04873_qure-vl-long-tail-automated-radiology-report-generation](papers/2026-12/2612.04873_qure-vl-long-tail-automated-radiology-report-generation) |
 | 2026-12-04 | 2612.04731 | A Neuro-Symbolic Framework for Knowledge Graph Construction from Text | cs.CL, cs.AI | [2612.04731_a-neuro-symbolic-framework-for-knowledge-graph-construction](papers/2026-12/2612.04731_a-neuro-symbolic-framework-for-knowledge-graph-construction) |
