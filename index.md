@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-08 | 2612.10909 | Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task | cs.AI, cs.CL, cs.SC | [2612.10909_executable-ontology-assessing-applicability-limits-on-a-comp](papers/2026-12/2612.10909_executable-ontology-assessing-applicability-limits-on-a-comp) |
+| 2026-12-08 | 2612.10481 | MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering | cs.AI | [2612.10481_mur2-mutually-guided-retrieval-and-reasoning-in-graphrag-for](papers/2026-12/2612.10481_mur2-mutually-guided-retrieval-and-reasoning-in-graphrag-for) |
 | 2026-12-08 | 2612.10226 | OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data | cs.AI | [2612.10226_ontologybench-benchmarking-how-agents-construct-utilize-and](papers/2026-12/2612.10226_ontologybench-benchmarking-how-agents-construct-utilize-and) |
 | 2026-12-08 | 2612.09862 | CHASE: Conformal Heuristic Search for Multi-hop Evidence Retrieval on Knowledge Graphs | cs.AI, cs.IR | [2612.09862_chase-conformal-heuristic-search-for-multi-hop-evidence-retr](papers/2026-12/2612.09862_chase-conformal-heuristic-search-for-multi-hop-evidence-retr) |
 | 2026-12-08 | 2612.09365 | VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies | cs.AI | [2612.09365_verbaonto-quote-pinned-review-decisions-for-llm-built-agent](papers/2026-12/2612.09365_verbaonto-quote-pinned-review-decisions-for-llm-built-agent) |
