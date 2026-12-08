@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-08 | 2612.11450 | Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations | cs.LG, cs.AI | [2612.11450_rethinking-tabular-foundation-models-for-decision-making-wit](papers/2026-12/2612.11450_rethinking-tabular-foundation-models-for-decision-making-wit) |
+| 2026-12-08 | 2612.11236 | AHEAD: Association Hypergraph Enhanced Adaptive Dual-pathway Reasoning for Temporal Knowledge Graph Extrapolation | cs.AI | [2612.11236_ahead-association-hypergraph-enhanced-adaptive-dual-pathway](papers/2026-12/2612.11236_ahead-association-hypergraph-enhanced-adaptive-dual-pathway) |
 | 2026-12-08 | 2612.10909 | Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task | cs.AI, cs.CL, cs.SC | [2612.10909_executable-ontology-assessing-applicability-limits-on-a-comp](papers/2026-12/2612.10909_executable-ontology-assessing-applicability-limits-on-a-comp) |
 | 2026-12-08 | 2612.10481 | MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering | cs.AI | [2612.10481_mur2-mutually-guided-retrieval-and-reasoning-in-graphrag-for](papers/2026-12/2612.10481_mur2-mutually-guided-retrieval-and-reasoning-in-graphrag-for) |
 | 2026-12-08 | 2612.10226 | OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data | cs.AI | [2612.10226_ontologybench-benchmarking-how-agents-construct-utilize-and](papers/2026-12/2612.10226_ontologybench-benchmarking-how-agents-construct-utilize-and) |
