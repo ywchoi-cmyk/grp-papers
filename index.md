@@ -2,6 +2,7 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-09 | 2612.13060 | Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning | cs.AI, cs.RO | [2612.13060_grounded-automated-and-explainable-a-neurosymbolic-framework](papers/2026-12/2612.13060_grounded-automated-and-explainable-a-neurosymbolic-framework) |
 | 2026-12-09 | 2612.13521 | LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution | cs.CL | [2612.13521_loopwriter-closed-loop-requirement-learning-for-generative-w](papers/2026-12/2612.13521_loopwriter-closed-loop-requirement-learning-for-generative-w) |
 | 2026-12-09 | 2612.13449 | Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale | cs.IR, cs.AI | [2612.13449_noesis-enterprise-knowledge-retrieval-without-confabulation](papers/2026-12/2612.13449_noesis-enterprise-knowledge-retrieval-without-confabulation) |
 | 2026-12-09 | 2612.13369 | When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction | cs.AI | [2612.13369_when-negative-triples-aren-t-completely-false-a-schema-injec](papers/2026-12/2612.13369_when-negative-triples-aren-t-completely-false-a-schema-injec) |
