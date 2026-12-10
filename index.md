@@ -2,6 +2,9 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-10 | 2612.14996 | CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval | cs.CL | [2612.14996_compassrag-navigating-multi-turn-graphrag-with-dynamic-evide](papers/2026-12/2612.14996_compassrag-navigating-multi-turn-graphrag-with-dynamic-evide) |
+| 2026-12-10 | 2612.14246 | BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection | cs.CL, cs.IR | [2612.14246_badcarrier-exploiting-graphrag-retrieval-interfaces-for-prom](papers/2026-12/2612.14246_badcarrier-exploiting-graphrag-retrieval-interfaces-for-prom) |
+| 2026-12-10 | 2612.14093 | Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies | cs.AI | [2612.14093_living-governed-agent-memory-in-postgresql-post-graph-rag-co](papers/2026-12/2612.14093_living-governed-agent-memory-in-postgresql-post-graph-rag-co) |
 | 2026-12-09 | 2612.13060 | Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning | cs.AI, cs.RO | [2612.13060_grounded-automated-and-explainable-a-neurosymbolic-framework](papers/2026-12/2612.13060_grounded-automated-and-explainable-a-neurosymbolic-framework) |
 | 2026-12-09 | 2612.13521 | LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution | cs.CL | [2612.13521_loopwriter-closed-loop-requirement-learning-for-generative-w](papers/2026-12/2612.13521_loopwriter-closed-loop-requirement-learning-for-generative-w) |
 | 2026-12-09 | 2612.13449 | Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale | cs.IR, cs.AI | [2612.13449_noesis-enterprise-knowledge-retrieval-without-confabulation](papers/2026-12/2612.13449_noesis-enterprise-knowledge-retrieval-without-confabulation) |
