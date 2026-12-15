@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-15 | 2612.21215 | Automated Diffractometry Through Neuro-Symbolic Synergy | cond-mat.mtrl-sci, cs.LG | [2612.21215_automated-diffractometry-through-neuro-symbolic-synergy](papers/2026-12/2612.21215_automated-diffractometry-through-neuro-symbolic-synergy) |
+| 2026-12-15 | 2612.21094 | SCALE Catalysis: A Community Framework for Evolving Knowledge | cs.DL, cond-mat.mtrl-sci, cs.AI | [2612.21094_scale-catalysis-a-community-framework-for-evolving-knowledge](papers/2026-12/2612.21094_scale-catalysis-a-community-framework-for-evolving-knowledge) |
 | 2026-12-15 | 2612.22469 | QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance | cs.LG, cs.AI | [2612.22469_quera-llm-augmented-selective-noise-detection-for-cost-aware](papers/2026-12/2612.22469_quera-llm-augmented-selective-noise-detection-for-cost-aware) |
 | 2026-12-15 | 2612.22468 | CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs | cs.LG, cs.AI | [2612.22468_cascade-calibration-aligned-structure-aware-self-consistent](papers/2026-12/2612.22468_cascade-calibration-aligned-structure-aware-self-consistent) |
 | 2026-12-15 | 2612.22311 | Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs | cs.LG, cs.AI | [2612.22311_zero-shot-logical-reasoning-for-arbitrarily-structured-queri](papers/2026-12/2612.22311_zero-shot-logical-reasoning-for-arbitrarily-structured-queri) |
