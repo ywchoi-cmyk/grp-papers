@@ -1,0 +1,16 @@
+# Evaluating AI Assistants for Scientific Computing with Archi
+
+- arXiv: https://arxiv.org/abs/2612.21129  (v1, submitted 2026-12-13, updated 2026-12-13)
+- Authors: Hasan Ozturk, Jason Mohoney, Antonio Battaglia, Luca Lavezzo, Pietro Lugato, Krittin Phornsiricharoenphant, Mariarosaria D'Alfonso, Hsuan-Chi Liu, Warren Nam, Juan Pablo Salas, Viphava Khlaisuwan, Dmytro Kovalskyi, Stefano Belforte, Katy Ellis, Tim Kraska, Christoph Paus
+- Categories: cs.IR, hep-ex
+- Collected: 2026-12-15 (KST)
+
+## Abstract
+
+AI agents are increasingly deployed for operations in scientific computing facilities, but how accurate they are, and which design choices matter, is rarely measured. We evaluate agents built with Archi, an open-source framework for operational AI agents in scientific computing, across three deployments. Two serve the CMS experiment at CERN, CMS Computing Operations and the CMS Remote Analysis Builder (CRAB), and one serves MIT's SubMIT Analysis Facility. In each deployment, we consolidate internal sources such as tickets, documentation, code, and commit history into one knowledge base, and agents search the identical data through five retrieval interfaces, from grep to vector search and a knowledge graph. We collect benchmarks of questions from real user traffic in each deployment, and grade the agents' answers, fact by fact, against expert-reviewed references. We compare accuracy and cost of different models, retrieval interfaces, number of search rounds, pseudonymization, and access to live services. The best setups state 81-90% of reference facts, driven by grounding in the knowledge base and live services. We see no consistent difference in recall between the five retrieval interfaces. Model choice matters more: even without the two smallest models, the best and the worst model differ by 6-16 points of recall. Among the models we tested, the best open-weight ones match or beat every commercial one except the largest in recall, but make more errors. This study provides quantitative evidence for selecting knowledge representations, models, and tools when building agents for scientific computing operations and balancing accuracy, privacy, and cost.
+
+## Figure 1
+
+![Figure 1](fig1.png)
+
+Figure 1. Archi’s decoupled architecture. Akmon consolidates the operational sources into one knowledge base, which Archi serves through five retrieval interfaces over identical data. Each evaluation setup uses one of these interfaces. In a multi-round loop, an LLM calls the active interface and the read-only live tools over MCP.
