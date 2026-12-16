@@ -2,6 +2,9 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-16 | 2612.24231 | AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation | cs.AI, cs.IR | [2612.24231_aiss-an-ontology-for-aircraft-turnaround-operations-and-even](papers/2026-12/2612.24231_aiss-an-ontology-for-aircraft-turnaround-operations-and-even) |
+| 2026-12-16 | 2612.23951 | HistGroup: Decomposing Ranking Gains in Temporal Knowledge Graph Forecasting | stat.AP, cs.LG | [2612.23951_histgroup-decomposing-ranking-gains-in-temporal-knowledge-gr](papers/2026-12/2612.23951_histgroup-decomposing-ranking-gains-in-temporal-knowledge-gr) |
+| 2026-12-16 | 2612.23301 | Entity Resolution in Ontology-Based Data Access | cs.DB | [2612.23301_entity-resolution-in-ontology-based-data-access](papers/2026-12/2612.23301_entity-resolution-in-ontology-based-data-access) |
 | 2026-12-15 | 2612.21215 | Automated Diffractometry Through Neuro-Symbolic Synergy | cond-mat.mtrl-sci, cs.LG | [2612.21215_automated-diffractometry-through-neuro-symbolic-synergy](papers/2026-12/2612.21215_automated-diffractometry-through-neuro-symbolic-synergy) |
 | 2026-12-15 | 2612.21094 | SCALE Catalysis: A Community Framework for Evolving Knowledge | cs.DL, cond-mat.mtrl-sci, cs.AI | [2612.21094_scale-catalysis-a-community-framework-for-evolving-knowledge](papers/2026-12/2612.21094_scale-catalysis-a-community-framework-for-evolving-knowledge) |
 | 2026-12-15 | 2612.22469 | QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance | cs.LG, cs.AI | [2612.22469_quera-llm-augmented-selective-noise-detection-for-cost-aware](papers/2026-12/2612.22469_quera-llm-augmented-selective-noise-detection-for-cost-aware) |
