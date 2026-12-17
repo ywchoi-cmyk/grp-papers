@@ -2,6 +2,10 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-18 | 2612.26993 | Semantics over structure - on the importance of Grounding Concept Embeddings | cs.AI | [2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc](papers/2026-12/2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc) |
+| 2026-12-18 | 2612.26456 | KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance | cs.AI | [2612.26456_kg-based-memory-of-intervention-scenarios-and-decisions-for](papers/2026-12/2612.26456_kg-based-memory-of-intervention-scenarios-and-decisions-for) |
+| 2026-12-18 | 2612.26198 | Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More | cs.CL, cs.AI | [2612.26198_refining-aruqula-vs-rebuilding-it-from-scratch-at-text2sparq](papers/2026-12/2612.26198_refining-aruqula-vs-rebuilding-it-from-scratch-at-text2sparq) |
+| 2026-12-18 | 2612.25748 | An evidence-traceable knowledge graph of dengue research cases | cs.AI | [2612.25748_an-evidence-traceable-knowledge-graph-of-dengue-research-cas](papers/2026-12/2612.25748_an-evidence-traceable-knowledge-graph-of-dengue-research-cas) |
 | 2026-12-16 | 2612.24231 | AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation | cs.AI, cs.IR | [2612.24231_aiss-an-ontology-for-aircraft-turnaround-operations-and-even](papers/2026-12/2612.24231_aiss-an-ontology-for-aircraft-turnaround-operations-and-even) |
 | 2026-12-16 | 2612.23951 | HistGroup: Decomposing Ranking Gains in Temporal Knowledge Graph Forecasting | stat.AP, cs.LG | [2612.23951_histgroup-decomposing-ranking-gains-in-temporal-knowledge-gr](papers/2026-12/2612.23951_histgroup-decomposing-ranking-gains-in-temporal-knowledge-gr) |
 | 2026-12-16 | 2612.23301 | Entity Resolution in Ontology-Based Data Access | cs.DB | [2612.23301_entity-resolution-in-ontology-based-data-access](papers/2026-12/2612.23301_entity-resolution-in-ontology-based-data-access) |
