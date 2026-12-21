@@ -1,0 +1,16 @@
+# A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification
+
+- arXiv: https://arxiv.org/abs/2612.30787  (v1, submitted 2026-12-18, updated 2026-12-18)
+- Authors: Joseph D. Preece, Haoruo Zhao, David Flynn, Paul Harvey
+- Categories: cs.AI
+- Collected: 2026-12-22 (KST)
+
+## Abstract
+
+The General Transit Feed Specification (GTFS) is a standard for publishing public transport data, used by transit agencies, researchers, and third-party applications worldwide. Existing semantic representations, most notably LinkedGTFS, demonstrate the potential of RDF-based publication and have subsequently been used by resources such as GTFS-Madrid-Bench. However, LinkedGTFS primarily focuses on translation into an RDF vocabulary rather than the formalisation of the specification semantics. This paper presents a dual-profiled ontology for GTFS, comprising both OWL 2 DL and OWL 2 RL artefacts. The OWL 2 DL variant provides an expressive and formally grounded conceptualisation of the specification, modelling explicit entities, implicit concepts, and documented constraints. We check consistency with HermiT and demonstrate how the ontology can be used to reveal ambiguities in the documentation. To support scalable reasoning over large GTFS datasets, we additionally provide a derived OWL 2 RL variant and accompanying Datalog rules for efficient materialisation. We evaluate this variant through a suite of 80 SPARQL queries. Mappings to LinkedGTFS are declared using SKOS, and we use atomic decomposition to evaluate the structural evolution from the previous work. This work provides a foundation for the development of GTFS knowledge graphs and further research into automated reasoning over public transport data.
+
+## Figure 1
+
+![Figure 1](fig1.png)
+
+Fig. 1: GTFS is widely adopted in the transport sector by various stakeholders [41, what-is-gtfs-001.png]. (Image redistributed from the GTFS website under CC BY 3.0.)

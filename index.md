@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-22 | 2612.31092 | GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text | cs.CL, cs.CE, cs.DB | [2612.31092_go-kgc-a-family-of-compact-open-llms-for-knowledge-graph-ext](papers/2026-12/2612.31092_go-kgc-a-family-of-compact-open-llms-for-knowledge-graph-ext) |
+| 2026-12-22 | 2612.30787 | A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification | cs.AI | [2612.30787_a-gtfs-ontology-dual-profiled-owl-2-dl-and-owl-2-rl-represen](papers/2026-12/2612.30787_a-gtfs-ontology-dual-profiled-owl-2-dl-and-owl-2-rl-represen) |
 | 2026-12-18 | 2612.26993 | Semantics over structure - on the importance of Grounding Concept Embeddings | cs.AI | [2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc](papers/2026-12/2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc) |
 | 2026-12-18 | 2612.26456 | KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance | cs.AI | [2612.26456_kg-based-memory-of-intervention-scenarios-and-decisions-for](papers/2026-12/2612.26456_kg-based-memory-of-intervention-scenarios-and-decisions-for) |
 | 2026-12-18 | 2612.26198 | Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More | cs.CL, cs.AI | [2612.26198_refining-aruqula-vs-rebuilding-it-from-scratch-at-text2sparq](papers/2026-12/2612.26198_refining-aruqula-vs-rebuilding-it-from-scratch-at-text2sparq) |
