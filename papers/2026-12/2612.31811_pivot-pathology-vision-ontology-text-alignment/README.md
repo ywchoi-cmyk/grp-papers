@@ -1,0 +1,16 @@
+# Pivot: Pathology Vision Ontology Text Alignment
+
+- arXiv: https://arxiv.org/abs/2612.31811  (v1, submitted 2026-12-19, updated 2026-12-19)
+- Authors: Hanlin Long, Zhao Chen, Caleb Chen Cao, Lei Chen
+- Categories: cs.CV, cs.AI
+- Collected: 2026-12-22 (KST)
+
+## Abstract
+
+Pathology images contain richer ontological structure than captions typically express, creating a semantic gap in pathology vision-language (VL) pretraining. We propose Pivot (Pathology Vision Ontology Text Alignment), which discovers image-relevant pathology ontologies and uses them as auxiliary alignment targets beyond the original image-caption pairs. Pivot uses standardized ontology entries with curated narrations, applies ontology-wise Beta-CDF quantile normalization to similarities from multiple pretrained pathology VL encoders, and performs calibrated cross-encoder aggregation for assignment. During pretraining, it preserves original image-caption pairs while adding retrieved narrations as separate text targets, avoiding caption rewriting or knowledge concatenation. Image-Ontology Contrastive (IOC) learning aligns images with multiple narrations; Visual Ontology Consistency (VOC) regularizes non-self image pairs sharing ontologies. Across matched Quilt-Net and KEP recipes, Pivot improves average weighted F1 by 0.09--0.11 and balanced accuracy by 0.09--0.10 on three zero-shot tasks. Scaled to 2.9M public pairs, Pivot-H records the highest average point estimates among the compared models on nine patch-level zero-shot tasks, with 0.73 weighted F1 and 0.76 balanced accuracy. With 223,169 public pairs, PivotP reaches 0.67 on both metrics, matching or exceeding models trained on over five times more data.
+
+## Figure 1
+
+![Figure 1](fig1.png)
+
+Figure 1: Motivation for Pivot. (a) Conventional VLP aligns each image only with its sparse caption, leaving visible pathology concepts unsupervised. (b) Pivot preserves the original image-caption pair, uses IOC to align the image with retrieved ontology narrations, and uses VOC to treat distinct images sharing ontologies as visual positives.

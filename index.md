@@ -2,6 +2,9 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-22 | 2612.31845 | PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG | cs.IR | [2612.31845_pocketgraph-just-in-time-knowledge-graphs-for-efficient-rag](papers/2026-12/2612.31845_pocketgraph-just-in-time-knowledge-graphs-for-efficient-rag) |
+| 2026-12-22 | 2612.31811 | Pivot: Pathology Vision Ontology Text Alignment | cs.CV, cs.AI | [2612.31811_pivot-pathology-vision-ontology-text-alignment](papers/2026-12/2612.31811_pivot-pathology-vision-ontology-text-alignment) |
+| 2026-12-22 | 2612.31466 | AI Harms: Taxonomy, Dataset and Real-World Map | cs.AI | [2612.31466_ai-harms-taxonomy-dataset-and-real-world-map](papers/2026-12/2612.31466_ai-harms-taxonomy-dataset-and-real-world-map) |
 | 2026-12-22 | 2612.31092 | GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text | cs.CL, cs.CE, cs.DB | [2612.31092_go-kgc-a-family-of-compact-open-llms-for-knowledge-graph-ext](papers/2026-12/2612.31092_go-kgc-a-family-of-compact-open-llms-for-knowledge-graph-ext) |
 | 2026-12-22 | 2612.30787 | A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification | cs.AI | [2612.30787_a-gtfs-ontology-dual-profiled-owl-2-dl-and-owl-2-rl-represen](papers/2026-12/2612.30787_a-gtfs-ontology-dual-profiled-owl-2-dl-and-owl-2-rl-represen) |
 | 2026-12-18 | 2612.26993 | Semantics over structure - on the importance of Grounding Concept Embeddings | cs.AI | [2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc](papers/2026-12/2612.26993_semantics-over-structure-on-the-importance-of-grounding-conc) |
