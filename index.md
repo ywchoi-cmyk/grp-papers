@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-24 | 2612.36676 | GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings | cs.AI | [2612.36676_gubrag-graph-unified-bridge-for-retrieval-augmented-generati](papers/2026-12/2612.36676_gubrag-graph-unified-bridge-for-retrieval-augmented-generati) |
+| 2026-12-24 | 2612.36662 | CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction | cs.AI | [2612.36662_coverkg-coverage-and-compactness-dual-rewards-for-knowledge](papers/2026-12/2612.36662_coverkg-coverage-and-compactness-dual-rewards-for-knowledge) |
 | 2026-12-23 | 2612.34915 | Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs | cs.CL, cs.AI, cs.LG | [2612.34915_form-definitions-structure-what-an-ontology-adds-for-small-l](papers/2026-12/2612.34915_form-definitions-structure-what-an-ontology-adds-for-small-l) |
 | 2026-12-23 | 2612.34453 | CliSO: An Ontology for Climate Services, from Climate Data to Hazards, Impacts and Risk | cs.DB, cs.AI, cs.CY | [2612.34453_cliso-an-ontology-for-climate-services-from-climate-data-to](papers/2026-12/2612.34453_cliso-an-ontology-for-climate-services-from-climate-data-to) |
 | 2026-12-23 | 2612.34248 | OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs | cs.CL, cs.SE | [2612.34248_ogen-ontology-grounded-generative-ui-in-enterprise-design-sy](papers/2026-12/2612.34248_ogen-ontology-grounded-generative-ui-in-enterprise-design-sy) |
