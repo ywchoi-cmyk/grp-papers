@@ -2,6 +2,8 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-29 | 2612.42468 | FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research | cs.IR, cond-mat.mtrl-sci, cs.CL | [2612.42468_flowbd-r1-ontology-guided-evidence-retrieval-for-redox-flow](papers/2026-12/2612.42468_flowbd-r1-ontology-guided-evidence-retrieval-for-redox-flow) |
+| 2026-12-29 | 2612.42098 | SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion | cs.CL | [2612.42098_safe-selective-abstention-and-fusion-of-experts-with-llm-rer](papers/2026-12/2612.42098_safe-selective-abstention-and-fusion-of-experts-with-llm-rer) |
 | 2026-12-29 | 2612.41561 | TurkicLex: A Lexical Knowledge Graph for the Turkic Languages | cs.CL | [2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages](papers/2026-12/2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages) |
 | 2026-12-28 | 2612.41272 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | cs.LG | [2612.41272_semantically-guided-dynamic-metric-learning-for-zero-shot-ur](papers/2026-12/2612.41272_semantically-guided-dynamic-metric-learning-for-zero-shot-ur) |
 | 2026-12-28 | 2612.40937 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | cs.AI | [2612.40937_aircraft-conceptual-design-chat-acdc-an-agentic-graphrag-fra](papers/2026-12/2612.40937_aircraft-conceptual-design-chat-acdc-an-agentic-graphrag-fra) |
