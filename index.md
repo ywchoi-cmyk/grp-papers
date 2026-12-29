@@ -2,6 +2,10 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-30 | 2612.44536 | QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement | cs.CL, cs.AI | [2612.44536_qcover-coverage-guaranteed-query-synthesis-for-knowledge-sel](papers/2026-12/2612.44536_qcover-coverage-guaranteed-query-synthesis-for-knowledge-sel) |
+| 2026-12-30 | 2612.44328 | Human-LLM Boundaries in Business Application Generation: How LLMs Fill Decisions the Specification Leaves Open | cs.SE, cs.AI | [2612.44328_human-llm-boundaries-in-business-application-generation-how](papers/2026-12/2612.44328_human-llm-boundaries-in-business-application-generation-how) |
+| 2026-12-30 | 2612.44061 | Learning to Walk Knowledge Graphs for Long-Document Retrieval | cs.IR | [2612.44061_learning-to-walk-knowledge-graphs-for-long-document-retrieva](papers/2026-12/2612.44061_learning-to-walk-knowledge-graphs-for-long-document-retrieva) |
+| 2026-12-30 | 2612.43827 | OWL Consistency Checking with Logical Neural Networks | cs.LG, cs.AI, cs.CL | [2612.43827_owl-consistency-checking-with-logical-neural-networks](papers/2026-12/2612.43827_owl-consistency-checking-with-logical-neural-networks) |
 | 2026-12-29 | 2612.42468 | FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research | cs.IR, cond-mat.mtrl-sci, cs.CL | [2612.42468_flowbd-r1-ontology-guided-evidence-retrieval-for-redox-flow](papers/2026-12/2612.42468_flowbd-r1-ontology-guided-evidence-retrieval-for-redox-flow) |
 | 2026-12-29 | 2612.42098 | SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion | cs.CL | [2612.42098_safe-selective-abstention-and-fusion-of-experts-with-llm-rer](papers/2026-12/2612.42098_safe-selective-abstention-and-fusion-of-experts-with-llm-rer) |
 | 2026-12-29 | 2612.41561 | TurkicLex: A Lexical Knowledge Graph for the Turkic Languages | cs.CL | [2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages](papers/2026-12/2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages) |
