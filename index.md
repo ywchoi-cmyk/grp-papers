@@ -2,6 +2,7 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-29 | 2612.41561 | TurkicLex: A Lexical Knowledge Graph for the Turkic Languages | cs.CL | [2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages](papers/2026-12/2612.41561_turkiclex-a-lexical-knowledge-graph-for-the-turkic-languages) |
 | 2026-12-28 | 2612.41272 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | cs.LG | [2612.41272_semantically-guided-dynamic-metric-learning-for-zero-shot-ur](papers/2026-12/2612.41272_semantically-guided-dynamic-metric-learning-for-zero-shot-ur) |
 | 2026-12-28 | 2612.40937 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | cs.AI | [2612.40937_aircraft-conceptual-design-chat-acdc-an-agentic-graphrag-fra](papers/2026-12/2612.40937_aircraft-conceptual-design-chat-acdc-an-agentic-graphrag-fra) |
 | 2026-12-28 | 2612.40654 | Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS | cs.DB, cs.AI | [2612.40654_scout-knowledge-grounded-telemetry-gated-multi-agent-bug-fin](papers/2026-12/2612.40654_scout-knowledge-grounded-telemetry-gated-multi-agent-bug-fin) |
