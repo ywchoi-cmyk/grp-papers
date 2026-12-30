@@ -2,6 +2,9 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2026-12-31 | 2612.46789 | AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs | cs.AI | [2612.46789_aog-uncertainty-guided-adaptive-reasoning-over-knowledge-gra](papers/2026-12/2612.46789_aog-uncertainty-guided-adaptive-reasoning-over-knowledge-gra) |
+| 2026-12-31 | 2612.46613 | PECO ontology for food safety domain applied in systems automating systematic literature reviews | cs.IR | [2612.46613_peco-ontology-for-food-safety-domain-applied-in-systems-auto](papers/2026-12/2612.46613_peco-ontology-for-food-safety-domain-applied-in-systems-auto) |
+| 2026-12-31 | 2612.46034 | How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents | cs.CL, cs.AI, cs.DB | [2612.46034_how-the-storage-format-of-methylation-knowledge-affects-the](papers/2026-12/2612.46034_how-the-storage-format-of-methylation-knowledge-affects-the) |
 | 2026-12-30 | 2612.44536 | QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement | cs.CL, cs.AI | [2612.44536_qcover-coverage-guaranteed-query-synthesis-for-knowledge-sel](papers/2026-12/2612.44536_qcover-coverage-guaranteed-query-synthesis-for-knowledge-sel) |
 | 2026-12-30 | 2612.44328 | Human-LLM Boundaries in Business Application Generation: How LLMs Fill Decisions the Specification Leaves Open | cs.SE, cs.AI | [2612.44328_human-llm-boundaries-in-business-application-generation-how](papers/2026-12/2612.44328_human-llm-boundaries-in-business-application-generation-how) |
 | 2026-12-30 | 2612.44061 | Learning to Walk Knowledge Graphs for Long-Document Retrieval | cs.IR | [2612.44061_learning-to-walk-knowledge-graphs-for-long-document-retrieva](papers/2026-12/2612.44061_learning-to-walk-knowledge-graphs-for-long-document-retrieva) |
