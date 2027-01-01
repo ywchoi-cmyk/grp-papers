@@ -2,6 +2,7 @@
 
 | Collected | arXiv ID | Title | Categories | Folder |
 |---|---|---|---|---|
+| 2027-01-01 | 2612.49363 | Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction | cs.AI | [2612.49363_bridging-theory-and-practice-through-llm-driven-knowledge-gr](papers/2026-12/2612.49363_bridging-theory-and-practice-through-llm-driven-knowledge-gr) |
 | 2027-01-01 | 2612.48295 | Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts | cs.AI, cs.CL | [2612.48295_per-relation-reliability-of-llm-based-knowledge-graph-extrac](papers/2026-12/2612.48295_per-relation-reliability-of-llm-based-knowledge-graph-extrac) |
 | 2027-01-01 | 2612.48147 | Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios | cs.CL, cs.AI | [2612.48147_benchmarking-and-improving-graphrag-methods-under-polysemous](papers/2026-12/2612.48147_benchmarking-and-improving-graphrag-methods-under-polysemous) |
 | 2027-01-01 | 2612.48022 | Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph | cs.CL | [2612.48022_benchmarking-and-distilling-an-llm-built-10-k-knowledge-grap](papers/2026-12/2612.48022_benchmarking-and-distilling-an-llm-built-10-k-knowledge-grap) |
